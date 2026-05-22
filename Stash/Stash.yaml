@@ -1,5 +1,5 @@
 # KevinXC
-# Update: 2026.05.14
+# Update: 2026.05.22
 # ------------------
 # 下载配置后，需要自行添加机场订阅链接
 # 找到 #远程订阅(代理集合) 部分，将 MyProxy 部分的 url 链接地址更换为自己的机场订阅链接
@@ -21,7 +21,7 @@ proxy-providers:
     health-check:
       enable: true
       interval: 60
-      url: http://cp.cloudflare.com/generate_204
+      url: https://www.gstatic.com/generate_204
 
   #美国节点
   MyProxy-US:
@@ -340,8 +340,8 @@ proxy-groups:
   - name: Final
     type: select
     proxies:
-      - DIRECT
       - Proxy
+      - DIRECT
       - Auto
       - Auto-HK
     icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Final01.png
@@ -505,6 +505,7 @@ rules:
   - DOMAIN-KEYWORD,chinamobile,DIRECT
   - DOMAIN-KEYWORD,cmcc,DIRECT
   - DOMAIN-KEYWORD,heclouds,DIRECT
+  - DOMAIN-KEYWORD,aiapi,DIRECT
   - DOMAIN-KEYWORD,bing,Proxy
   - DOMAIN-KEYWORD,copilot,Proxy
 
