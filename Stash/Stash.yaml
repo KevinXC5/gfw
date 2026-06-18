@@ -20,8 +20,8 @@ proxy-providers:
     exclude-type: "Trojan"
     health-check:
       enable: true
-      interval: 60
-      url: https://www.gstatic.com/generate_204
+      interval: 300
+      url: http://www.gstatic.com/generate_204
 
   #美国节点
   MyProxy-US:
@@ -66,7 +66,7 @@ proxy-groups:
 
   - name: Auto
     type: url-test
-    interval: 60
+    interval: 180
     url: http://www.gstatic.com/generate_204
     icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Auto.png
     use:
@@ -74,7 +74,7 @@ proxy-groups:
 
   - name: Auto-HK
     type: url-test
-    interval: 60
+    interval: 180
     url: http://www.gstatic.com/generate_204
     icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Auto.png
     use:
@@ -134,7 +134,7 @@ proxy-groups:
 
   - name: OpenAI
     type: select
-    proxies:
+    proxies: &common-proxies
       - Proxy
       - US
       - HK
@@ -148,100 +148,37 @@ proxy-groups:
 
   - name: Gemini
     type: select
-    proxies:
-      - Proxy
-      - US
-      - HK
-      - JP
-      - TW
-      - SG
-      - Auto
-      - Auto-HK
-      - DIRECT
+    proxies: *common-proxies
     icon: https://raw.githubusercontent.com/KevinXC5/gfw/main/assets/icons/Gemini.png
 
   - name: Anthropic
     type: select
-    proxies:
-      - Proxy
-      - US
-      - HK
-      - JP
-      - TW
-      - SG
-      - Auto
-      - Auto-HK
-      - DIRECT
+    proxies: *common-proxies
     icon: https://raw.githubusercontent.com/KevinXC5/gfw/main/assets/icons/Claude.png
 
   - name: Netflix
     type: select
-    proxies:
-      - Proxy
-      - US
-      - HK
-      - JP
-      - TW
-      - SG
-      - Auto
-      - Auto-HK
-      - DIRECT
+    proxies: *common-proxies
     icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Netflix.png
 
   - name: Disney+
     type: select
-    proxies:
-      - Proxy
-      - US
-      - HK
-      - JP
-      - TW
-      - SG
-      - Auto
-      - Auto-HK
-      - DIRECT
+    proxies: *common-proxies
     icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Disney+.png
 
   - name: HBO
     type: select
-    proxies:
-      - Proxy
-      - US
-      - HK
-      - JP
-      - TW
-      - SG
-      - Auto
-      - Auto-HK
-      - DIRECT
+    proxies: *common-proxies
     icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/HBO.png
 
   - name: Youtube
     type: select
-    proxies:
-      - Proxy
-      - US
-      - HK
-      - JP
-      - TW
-      - SG
-      - Auto
-      - Auto-HK
-      - DIRECT
+    proxies: *common-proxies
     icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Youtube.png
 
   - name: Spotify
     type: select
-    proxies:
-      - Proxy
-      - US
-      - HK
-      - JP
-      - TW
-      - SG
-      - Auto
-      - Auto-HK
-      - DIRECT
+    proxies: *common-proxies
     icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Spotify.png
 
   - name: Bilibili
@@ -269,21 +206,12 @@ proxy-groups:
 
   - name: Twitter
     type: select
-    proxies:
-      - Proxy
-      - US
-      - HK
-      - JP
-      - TW
-      - SG
-      - Auto
-      - Auto-HK
-      - DIRECT
+    proxies: *common-proxies
     icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Twitter.png
 
   - name: Apple
     type: select
-    proxies:
+    proxies: &direct-first-proxies
       - DIRECT
       - Proxy
       - US
@@ -297,44 +225,17 @@ proxy-groups:
 
   - name: Google
     type: select
-    proxies:
-      - Proxy
-      - US
-      - HK
-      - JP
-      - TW
-      - SG
-      - Auto
-      - Auto-HK
-      - DIRECT
+    proxies: *common-proxies
     icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Google.png
 
   - name: Microsoft
     type: select
-    proxies:
-      - DIRECT
-      - Proxy
-      - US
-      - HK
-      - JP
-      - TW
-      - SG
-      - Auto
-      - Auto-HK
+    proxies: *direct-first-proxies
     icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Microsoft.png
 
   - name: Mainland
     type: select
-    proxies:
-      - DIRECT
-      - Proxy
-      - US
-      - HK
-      - JP
-      - TW
-      - SG
-      - Auto
-      - Auto-HK
+    proxies: *direct-first-proxies
     icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Mainland.png
 
   - name: Final
