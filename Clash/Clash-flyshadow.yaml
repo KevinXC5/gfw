@@ -244,14 +244,20 @@ rule-providers:
 # 判定顺序：先匹配先生效
 # ---------------------------------------------------------------------------
 rules:
-  # 局域网 / 保留地址直连
+  # ---- IPv6 本地 / NAS 直连（必须用 IP-CIDR6，不能写 IP-CIDR）----
+  - IP-CIDR6,::1/128,DIRECT,no-resolve
+  - IP-CIDR6,fe80::/10,DIRECT,no-resolve
+  - IP-CIDR6,fc00::/7,DIRECT,no-resolve
+  # 2409::/16 国内（中国移动等）IPv6 前缀，整段直连
+  - IP-CIDR6,2409::/16,DIRECT,no-resolve
+
+  # ---- IPv4 局域网 / 保留地址直连 ----
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
   - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
   - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
   - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
   - IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
   - IP-CIDR,224.0.0.0/4,DIRECT,no-resolve
-  - IP-CIDR,fe80::/10,DIRECT,no-resolve
   - IP-CIDR,119.28.28.28/32,DIRECT,no-resolve
   - IP-CIDR,182.254.116.0/24,DIRECT,no-resolve
 
