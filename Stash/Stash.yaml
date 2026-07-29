@@ -1,5 +1,5 @@
 # KevinXC
-# Update: 2026.05.22
+# Update: 2026.07.29
 # ------------------
 # 下载配置后，需要自行添加机场订阅链接
 # 找到 #远程订阅(代理集合) 部分，将 MyProxy 部分的 url 链接地址更换为自己的机场订阅链接
@@ -262,7 +262,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: OpenAI
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/OpenAI/OpenAI.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.yaml
 
   Gemini-rules:
     type: http
@@ -270,7 +270,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Gemini
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Gemini/Gemini.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.yaml
 
   Anthropic-rules:
     type: http
@@ -278,7 +278,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Anthropic
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Anthropic/Anthropic.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Anthropic/Anthropic.yaml
 
   Netflix-rules:
     type: http
@@ -286,7 +286,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Netflix
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Netflix/Netflix.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix.yaml
 
   Disney-rules:
     type: http
@@ -294,7 +294,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Disney
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Disney/Disney.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney.yaml
 
   HBO-rules:
     type: http
@@ -302,7 +302,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: HBO
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/HBO/HBO.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HBO/HBO.yaml
 
   Youtube-rules:
     type: http
@@ -310,7 +310,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Youtube
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/YouTube/YouTube.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml
 
   Spotify-rules:
     type: http
@@ -318,7 +318,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Spotify
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Spotify/Spotify.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml
 
   Bilibili-rules:
     type: http
@@ -326,7 +326,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Bilibili
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/BiliBili/BiliBili.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml
 
   Telegram-rules:
     type: http
@@ -334,7 +334,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Telegram
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Telegram/Telegram.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml
 
   Twitter-rules:
     type: http
@@ -342,7 +342,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Twitter
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Twitter/Twitter.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml
 
   Apple-rules:
     type: http
@@ -350,7 +350,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Apple
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Apple/Apple.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple.yaml
 
   Google-rules:
     type: http
@@ -358,7 +358,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Google
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Google/Google.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml
 
   Microsoft-rules:
     type: http
@@ -366,7 +366,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Microsoft
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Microsoft/Microsoft.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml
 
   Mainland-rules:
     type: http
@@ -374,7 +374,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Mainland
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/China/China.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/China/China.yaml
 
   MainlandIP-rules:
     type: http
@@ -382,7 +382,7 @@ rule-providers:
     behavior: ipcidr
     interval: 14400
     name: MainlandIP
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_IP.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_IP.yaml
 
   Global-rules:
     type: http
@@ -390,7 +390,7 @@ rule-providers:
     behavior: classical
     interval: 14400
     name: Outside
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Global/Global_Classical.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Global/Global_Classical.yaml
 
 #分流规则引用
 rules:

@@ -125,119 +125,119 @@ rule-providers:
     path: ./ruleset/OpenAI.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/OpenAI/OpenAI.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.yaml
 
   Gemini-rules:
     type: http
     path: ./ruleset/Gemini.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Gemini/Gemini.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.yaml
 
   Anthropic-rules:
     type: http
     path: ./ruleset/Claude.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Claude/Claude.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Claude/Claude.yaml
 
   Netflix-rules:
     type: http
     path: ./ruleset/Netflix.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Netflix/Netflix.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix.yaml
 
   Disney-rules:
     type: http
     path: ./ruleset/Disney.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Disney/Disney.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney.yaml
 
   HBO-rules:
     type: http
     path: ./ruleset/HBO.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/HBO/HBO.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HBO/HBO.yaml
 
   Youtube-rules:
     type: http
     path: ./ruleset/YouTube.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/YouTube/YouTube.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml
 
   Spotify-rules:
     type: http
     path: ./ruleset/Spotify.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Spotify/Spotify.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml
 
   Bilibili-rules:
     type: http
     path: ./ruleset/BiliBili.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/BiliBili/BiliBili.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml
 
   Telegram-rules:
     type: http
     path: ./ruleset/Telegram.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Telegram/Telegram.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml
 
   Twitter-rules:
     type: http
     path: ./ruleset/Twitter.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Twitter/Twitter.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml
 
   Apple-rules:
     type: http
     path: ./ruleset/Apple.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Apple/Apple.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple.yaml
 
   Google-rules:
     type: http
     path: ./ruleset/Google.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Google/Google.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml
 
   Microsoft-rules:
     type: http
     path: ./ruleset/Microsoft.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Microsoft/Microsoft.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml
 
   Mainland-rules:
     type: http
     path: ./ruleset/China.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/China/China.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/China/China.yaml
 
   MainlandIP-rules:
     type: http
     path: ./ruleset/ChinaIPs_IP.yaml
     behavior: ipcidr
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaIPs/ChinaIPs_IP.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaIPs/ChinaIPs_IP.yaml
 
   Global-rules:
     type: http
     path: ./ruleset/Global_Classical.yaml
     behavior: classical
     interval: 14400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Global/Global_Classical.yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Global/Global_Classical.yaml
 
 # ---------------------------------------------------------------------------
 # 分流规则（与 stash.yaml 一致，国内优先直连）
