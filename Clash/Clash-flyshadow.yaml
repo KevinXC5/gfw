@@ -5,10 +5,12 @@
 # - 国内与局域网流量走 DIRECT，不进 FlyShadow
 #
 # 使用前请确认：
-# 1. FlyShadow 已连接，本地混合端口为 7890（若不同请改下方 port）
+# 1. FlyShadow 已连接，本地混合端口与下方 proxies.port 一致（默认 17890）
 # 2. 关闭 FlyShadow「系统代理」，只保留本地监听当上游
-# 3. OpenSurge 的 mixed-port 不要再用 7890（建议 17890）
-# 4. 导入 OpenSurge 时用 profile_mode: imported，本文件只贡献
+# 3. OpenSurge 的 mixed-port 不要与 FlyShadow 端口冲突（建议 7890）
+# 4. 透明代理(TUN)下必须：OpenSurge 主配置 find-process-mode: always
+#    （或 strict），本文件靠 PROCESS-* 规则把 FlyShadow 进程放行直连
+# 5. 导入 OpenSurge 时用 profile_mode: imported，本文件只贡献
 #    proxies / proxy-groups / rule-providers / rules
 
 # ---------------------------------------------------------------------------
@@ -262,6 +264,17 @@ rule-providers:
 # 判定顺序：先匹配先生效
 # ---------------------------------------------------------------------------
 rules:
+  # ---- FlyShadow 进程放行（透明代理必备，避免出站被 TUN 抓回形成回环）----
+  # 需主配置开启 find-process-mode: always（或 strict）后进程规则才生效
+  - PROCESS-NAME,FlyShadow,DIRECT
+  - PROCESS-NAME,flyshadow,DIRECT
+  - PROCESS-NAME,FlyShadow Helper,DIRECT
+  - PROCESS-NAME,FlyShadow Helper (Renderer),DIRECT
+  - PROCESS-NAME,FlyShadow Helper (GPU),DIRECT
+  - PROCESS-NAME,FlyShadow Helper (Plugin),DIRECT
+  - PROCESS-NAME-REGEX,(?i)flyshadow,DIRECT
+  - PROCESS-PATH-REGEX,(?i).*[Ff]ly[Ss]hadow.*,DIRECT
+
   # ---- IPv6 本地 / NAS 直连（必须用 IP-CIDR6，不能写 IP-CIDR）----
   - IP-CIDR6,::1/128,DIRECT,no-resolve
   - IP-CIDR6,fe80::/10,DIRECT,no-resolve
