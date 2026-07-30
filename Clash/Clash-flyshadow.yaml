@@ -40,6 +40,7 @@ proxy-groups:
       - FlyShadow-SOCKS5
       - FlyShadow-HTTP
       - DIRECT
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Proxy.png
 
   # 默认走代理的业务（第一项为默认）
   - name: Global
@@ -47,50 +48,62 @@ proxy-groups:
     proxies: &proxy-first
       - Proxy
       - DIRECT
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Outside.png
 
   - name: OpenAI
     type: select
     proxies: *proxy-first
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/OpenAI.png
 
   - name: Gemini
     type: select
     proxies: *proxy-first
+    icon: https://raw.githubusercontent.com/KevinXC5/gfw/main/assets/icons/Gemini.png
 
   - name: Anthropic
     type: select
     proxies: *proxy-first
+    icon: https://raw.githubusercontent.com/KevinXC5/gfw/main/assets/icons/Claude.png
 
   - name: Netflix
     type: select
     proxies: *proxy-first
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Netflix.png
 
   - name: Disney+
     type: select
     proxies: *proxy-first
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Disney+.png
 
   - name: HBO
     type: select
     proxies: *proxy-first
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/HBO.png
 
   - name: Youtube
     type: select
     proxies: *proxy-first
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Youtube.png
 
   - name: Spotify
     type: select
     proxies: *proxy-first
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Spotify.png
 
   - name: Telegram
     type: select
     proxies: *proxy-first
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Telegram.png
 
   - name: Twitter
     type: select
     proxies: *proxy-first
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Twitter.png
 
   - name: Google
     type: select
     proxies: *proxy-first
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Google.png
 
   # 默认直连的业务（可临时改走 Proxy）
   - name: Bilibili
@@ -98,23 +111,28 @@ proxy-groups:
     proxies: &direct-first
       - DIRECT
       - Proxy
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Bilibili.png
 
   - name: Apple
     type: select
     proxies: *direct-first
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Apple.png
 
   - name: Microsoft
     type: select
     proxies: *direct-first
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Microsoft.png
 
   - name: Mainland
     type: select
     proxies: *direct-first
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Mainland.png
 
   # 兜底：默认代理；更怕误代理可改成 DIRECT 优先
   - name: Final
     type: select
     proxies: *proxy-first
+    icon: https://raw.githubusercontent.com/erdongchanyo/icon/main/Policy-Filter/Final01.png
 
 # ---------------------------------------------------------------------------
 # 规则集：沿用 blackmatrix7（与 stash.yaml 相同来源）
