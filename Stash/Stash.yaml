@@ -5,6 +5,20 @@
 # 找到 #远程订阅(代理集合) 部分，将 MyProxy 部分的 url 链接地址更换为自己的机场订阅链接
 # 此处推荐使用Sub-Store订阅链接，多机场用户可以将多个机场订阅整合为一个 Sub-Store 订阅
 
+# DNS 配置（若机场使用私有 DoH 解析伪装节点域名，可取消注释并替换为机场提供的 nameserver-policy）
+# dns:
+#   prefer-h3: true
+#   enable: true
+#   ipv6: true
+#   use-system-hosts: false
+#   listen: '127.0.0.1:5335'
+#   enhanced-mode: fake-ip
+#   fake-ip-range: 198.18.0.1/16
+#   fake-ip-filter: ['*.lan', 'stun.*.*.*', 'stun.*.*', time.windows.com, time.nist.gov, time.apple.com, time.asia.apple.com, '*.ntp.org.cn', '*.openwrt.pool.ntp.org', time1.cloud.tencent.com, time.ustc.edu.cn, pool.ntp.org, ntp.ubuntu.com, ntp.aliyun.com, ntp1.aliyun.com, ntp2.aliyun.com, ntp3.aliyun.com, ntp4.aliyun.com, ntp5.aliyun.com, ntp6.aliyun.com, ntp7.aliyun.com, time1.aliyun.com, time2.aliyun.com, time3.aliyun.com, time4.aliyun.com, time5.aliyun.com, time6.aliyun.com, time7.aliyun.com, '*.time.edu.cn', time1.apple.com, time2.apple.com, time3.apple.com, time4.apple.com, time5.apple.com, time6.apple.com, time7.apple.com, time1.google.com, time2.google.com, time3.google.com, time4.google.com, music.163.com, '*.music.163.com', '*.126.net', musicapi.taihe.com, music.taihe.com, songsearch.kugou.com, trackercdn.kugou.com, '*.kuwo.cn', api-jooxtt.sanook.com, api.joox.com, joox.com, y.qq.com, '*.y.qq.com', streamoc.music.tc.qq.com, mobileoc.music.tc.qq.com, isure.stream.qqmusic.qq.com, dl.stream.qqmusic.qq.com, aqqmusic.tc.qq.com, amobile.music.tc.qq.com, '*.xiami.com', '*.music.migu.cn', music.migu.cn, '*.msftconnecttest.com', '*.msftncsi.com', localhost.ptlogin2.qq.com, '*.*.*.srv.nintendo.net', '*.*.stun.playstation.net', 'xbox.*.*.microsoft.com', '*.ipv6.microsoft.com', '*.*.xboxlive.com', speedtest.cros.wr.pvp.net]
+#   default-nameserver: [system, 180.76.76.76, 182.254.118.118, 8.8.8.8, 180.184.2.2, '2400:3200::1']
+#   nameserver: ['https://223.5.5.5/dns-query#skip-cert-verify=true', 'https://doh.pub/dns-query#skip-cert-verify=true', 'https://dns.alidns.com/dns-query#skip-cert-verify=true', 'tls://223.5.5.5#skip-cert-verify=true', 'tls://dot.pub#skip-cert-verify=true', 'tls://dns.alidns.com#skip-cert-verify=true', 'https://223.6.6.6/dns-query#skip-cert-verify=true&h3=true', 'https://cloudflare-dns.com/dns-query#skip-cert-verify=true']
+#   nameserver-policy: { '+.xxx.com': ['https://xxx/dns-query/xxx#skip-cert-verify=true'] }
+
 #远程订阅(代理集合)
 proxy-providers:
   #建立锚点
